@@ -107,6 +107,15 @@ h2::after{content:"❖";display:block;color:var(--gold);font-size:.9rem;margin-t
 .popular h2::after,.booking h2::after{margin-inline:auto}
 .booking{background:radial-gradient(circle at 20% 80%,#0a6b3d44 0,transparent 45%),radial-gradient(circle at 85% 20%,#b3282f33 0,transparent 40%),#0a0a0aee}
 .about-img{background:radial-gradient(circle at 50% 120%,#e8c27a33,transparent 60%),linear-gradient(135deg,#0a4d2c,#101a0e 60%,#4a2a14);border:1px solid #e8c27a44;border-radius:999px 999px 10px 10px}
+/* Site background photo: images/bg.png */
+body{background:#0d0d0d}
+body::before{background:#0d0d0d url("images/bg.png") center/cover no-repeat;background-image:url("images/bg.png")}
+body::after{background:linear-gradient(#0d0d0d55,#0d0d0dcc 55%,#0d0d0de6),radial-gradient(circle at 0 0,#0a6b3d33,transparent 45%),radial-gradient(circle at 100% 100%,#b3282f26,transparent 45%)}
+.hero::before{display:none}
+.hero{text-shadow:0 2px 14px #000c}
+.card,.info,.events,blockquote{background:#121212e6;backdrop-filter:blur(4px)}
+.booking{background:#0a0a0acc}
+footer{background:#0a0a0af2}
 /* reveal */
 .reveal{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
